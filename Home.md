@@ -10,6 +10,12 @@ El dispositivo cuenta con 3 elementos:
 
 PREPARACIÓN DE LA MICA
 
+
 ARMADO DEL PROTECTOR
+
+CONDICIONES DE USO
+
+El uso recomendado es en complemento de todos los EPP reglamentarios (Mascarilla+anteojo+gorro)
+Se puede usar con mascarilla o por si solo en caso de ultimo recurso.
 
 
