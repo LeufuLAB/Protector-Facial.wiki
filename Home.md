@@ -9,7 +9,7 @@ El dispositivo cuenta con 3 elementos:
 - Un elástico para ajustar.
 
 PREPARACIÓN DE LA MICA
-
+[Video Instructiva](https://www.youtube.com/watch?v=unSF5g13AAU)
 
 ARMADO DEL PROTECTOR
 
